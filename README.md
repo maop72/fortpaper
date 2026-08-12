@@ -54,4 +54,4 @@ python3 fortpaper.py
 
 ## Basic backup restauration
 
-See (`recovery_guide`)[recovery_guide.md].
+See [`recovery_guide`](recovery_guide.md).
