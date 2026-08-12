@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     xmlns:xlink="http://www.w3.org/1999/xlink"
+     xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+     xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+     width="210mm" height="297mm" viewBox="0 0 210 297">
+  <!-- FortPaper template: two A4 pages, front and back. -->
+  <sodipodi:namedview id="namedview1">
+    <inkscape:page x="0" y="0" width="210" height="297" id="page1"/>
+    <inkscape:page x="0" y="297" width="210" height="297" id="page2"/>
+  </sodipodi:namedview>
+  <defs>
+    <style type="text/css"><![CDATA[
+      .title { font-family: sans-serif; font-size: 8px; font-weight: bold; }
+      .subtitle { font-family: sans-serif; font-size: 4px; }
+      .heading { font-family: sans-serif; font-size: 5px; font-weight: bold; }
+      .label { font-family: sans-serif; font-size: 3.2px; font-weight: bold; }
+      .body { font-family: sans-serif; font-size: 3.2px; }
+      .mono { font-family: monospace; font-size: 2.8px; }
+      .smallmono { font-family: monospace; font-size: 3px; }
+      .note { font-family: sans-serif; font-size: 2.8px; }
+      .line { stroke: #000000; stroke-width: 0.3; }
+      .box { fill: none; stroke: #000000; stroke-width: 0.3; }
+      .recovery { font-family: monospace; font-size: 2.35px; line-height: 2.4px; }
+    ]]>
+</style>
+  </defs>
+
+  <!-- FRONT -->
+  <g id="front" transform="translate(0,0)">
+    <rect x="8" y="8" width="194" height="280" class="box"/>
+
+    <text x="13" y="18" class="title">FortPaper</text>
+    <text x="13" y="24" class="subtitle">https://maop72.github.io/fortpaper</text>
+
+    <text x="150" y="18" class="label">SHEET</text>
+    <text id="fp-sheet-number" x="164.5" y="18" class="body">1</text>
+    <text x="168.5" y="18" class="body">/</text>
+    <text id="fp-sheet-total-front" x="172.5" y="18" class="body">6</text>
+    <text x="183" y="18" class="label">t =</text>
+    <text id="fp-threshold-front" x="188" y="18" class="body">3</text>
+
+    <line x1="13" y1="29" x2="197" y2="29" class="line"/>
+
+    <text x="13" y="39" class="label">Encrypted secret — QR version</text>
+
+    <g id="fp-secret-qr">
+      <rect x="57" y="42" width="96" height="96" class="box"/>
+      <text x="78" y="90" class="note">QR CODE</text>
+    </g>
+
+    <text x="13" y="152" class="label">Encrypted secret — ASCII version</text>
+
+    <g id="fp-secret-ascii">
+      <rect x="13" y="157" width="184" height="65" class="box"/>
+      <text x="17" y="162" class="smallmono" xml:space="preserve">ASCII Armor content</text>
+    </g>
+
+    
+    <g id="fp-other-text">
+      <rect x="13" y="227" width="184" height="39" class="box"/>
+      <text x="17" y="228" class="note" visibility="hidden">.</text>
+    </g>
+
+    <text x="13" y="273" class="label">Generation date:</text>
+    <text id="fp-generation-date" x="50" y="273" class="body">10/08/2026</text>
+
+  </g>
+
+  <!-- BACK -->
+  <g id="back" transform="translate(0,297)">
+    <rect x="8" y="8" width="194" height="280" class="box"/>
+
+    <text x="13" y="18" class="title">FortPaper</text>
+    <text x="13" y="24" class="subtitle">https://maop72.github.io/fortpaper</text>
+
+    <text x="150" y="18" class="label">SHEET</text>
+    <text id="fp-share-number" x="165" y="18" class="body">1</text>
+    <text x="169" y="18" class="body">/</text>
+    <text id="fp-sheet-total" x="174" y="18" class="body">6</text>
+    <text x="188" y="18" class="label">t =</text>
+    <text id="fp-threshold-value" x="192" y="18" class="body">3</text>
+
+    <line x1="13" y1="29" x2="197" y2="29" class="line"/>
+
+    <text x="13" y="40" class="label">Shamir share — QR version</text>
+
+    <g id="fp-share-qr">
+      <rect x="78" y="45" width="54" height="54" class="box"/>
+      <text x="87" y="74" class="note">QR CODE</text>
+    </g>
+
+    <text x="13" y="122" class="label">Shamir share — ASCII version</text>
+    <g id="fp-share-ascii">
+      <rect x="13" y="127" width="184" height="15" class="box"/>
+      <text x="17" y="136" class="mono">1-...</text>
+    </g>
+
+    
+    <text x="13" y="156" class="label">sha256</text>
+
+    <g id="fp-passphrase-hash">
+      <rect x="13" y="158" width="184" height="6" class="box"/>
+      <text x="17" y="162.5" class="mono">hash  passphrase.txt</text>
+    </g>
+
+    <g id="fp-words-hash">
+      <rect x="13" y="165" width="184" height="6" class="box"/>
+      <text x="17" y="169.5" class="mono">hash  words.txt</text>
+    </g>
+
+    
+    <text x="13" y="181.5" class="label">RECOVERY</text>
+    <g id="fp-recovery-guide" xml:space="preserve">
+      <rect x="13" y="184.5" width="184" height="103.0" class="box"/>
+      <text x="17" y="186.85" class="recovery" xml:space="preserve" visibility="hidden">.</text>
+    </g>
+  </g>
+</svg>
