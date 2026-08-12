@@ -11,7 +11,7 @@ to recover the backup.
 See [`docs/fortpaper.md`](docs/fortpaper.md) for the complete
 specification.
 
-## Basic usage
+## Basic backup generation
 
 FortPaper requires Linux, Python 3, GnuPG, `ssss`, `qrencode` and
 Inkscape.
@@ -51,3 +51,7 @@ Then run:
 ``` bash
 python3 fortpaper.py
 ```
+
+## Basic backup restauration
+
+See (`recovery_guide`)[recovery_guide.md].
