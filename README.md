@@ -4,9 +4,15 @@ FortPaper is a paper-based distributed backup system for
 self-custodial Bitcoin wallets.
 
 It encrypts a Bitcoin wallet backup and distributes the
-encryption password using Shamir Secret Sharing. With a `t-of-n`
-configuration, any `t` of the `n` generated sheets are sufficient
-to recover the backup.
+encryption password using Shamir Secret Sharing, generating `n`
+PDF sheets. With a `t-of-n` configuration, any `t` of these
+sheets are sufficient to recover the backup.
+
+Example sheets:
+
+- [sheet_example_front](sheet_example_front.png)
+
+- [sheet_example_back](sheet_example_back.png)
 
 See [`docs/fortpaper.md`](docs/fortpaper.md) for the complete
 specification.
