@@ -2,7 +2,7 @@
 
 A paper-based distributed backup system for Bitcoin wallets.
 
-Miguel Ortuño, August 2026
+Miguel Ortuño, August - December 2026
 
 ## Introduction
 
@@ -12,6 +12,22 @@ compatible with standard conventions. The system utilizes the
 BIP-39 and OpenPGP standards, as well as Shamir Secret Sharing
 (`ssss`). The wallet is generated from a 24-word BIP-39 mnemonic
 phrase and a BIP-39 passphrase.
+
+A BIP-39 passphrase is an optional additional string combined
+with the mnemonic to derive the wallet's seed. It provides an
+additional layer of protection: the same mnemonic combined with
+different passphrases produces different wallets.
+
+The same Trezor device can manage multiple wallets: one derived
+from the mnemonic (the list of words) alone, and others derived
+from the same mnemonic combined with different passphrases.
+
+According to Trezor Suite, it must be composed of uppercase or
+lowercase letters, numbers and special characters.
+
+Allowed special characters are:
+
+! " # $ % & \ ' ( ) * + - . / : ; < = > ? @ [ ] ^ _ ` { | } ~
 
 The backup consists of six self-contained sheets of paper. Any
 subset of three sheets is sufficient to obtain the 24 words and

@@ -230,10 +230,12 @@ def read_passphrase(path):
             "found {}.".format(len(data))
         )
 
-    for position, character in enumerate(data, 1):
-        code = ord(character)
+    allowed_special = set('!"#$%&\'()*+-./:;<=>?@[]^_`{|}~')
 
-        if code < 0x21 or code > 0x7e:
+    for position, character in enumerate(data, 1):
+        if not ( (character.isascii() and character.isalnum())
+                or character in allowed_special):
+            code = ord(character)
             raise FortPaperError(
                 "passphrase.txt contains invalid character U+{:04X} "
                 "at position {}.".format(code, position)
@@ -308,12 +310,12 @@ def ask_gpg_password(debug):
         return validate_gpg_password(data)
 
     while True:
-        first = normalize_gpg_password(input("GPG password (spaces are ignored): "))
+        first = normalize_gpg_password(
+            input("GPG password (64 hexa chars, spaces are ignored): "))
 
         if not valid_gpg_password(first):
             print(
-                "Invalid GPG password. Enter exactly 64 hexadecimal "
-                "characters."
+                "Invalid GPG password. Enter 64 hexadecimal characters"
             )
             continue
 

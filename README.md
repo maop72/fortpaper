@@ -36,7 +36,34 @@ Prepare:
 
   The BIP-39 passphrase.
 
+  A passphrase is an optional additional string combined with the
+  mnemonic to derive the wallet's seed. It provides an additional
+  layer of protection: the same mnemonic combined with different
+  passphrases produces different wallets.
+
+  The same Trezor device can manage multiple wallets: one derived
+  from the mnemonic (the list of words) alone, and others derived
+  from the same mnemonic combined with different passphrases.
+
+  According to Trezor Suite, it must be composed of uppercase or
+  lowercase letters, numbers and special characters.
+
+  Allowed special characters are:
+
+  ! " # $ % & \ ' ( ) * + - . / : ; < = > ? @ [ ] ^ _ ` { | } ~
+
+  FortPaper requires *passphrase.txt* to contain between 32 and
+  40 characters.
+
 - A strong GPG password.
+
+  Used to encrypt the *secret* stored in FortPaper sheets.
+
+  The secret is a ZIP file named secret.zip, containing the files
+  *words.txt* and *passphrase.txt*.
+
+  Must consist of exactly 64 hexadecimal characters (0-9, A-F).
+  Spaces are allowed and ignored.
 
 Optionally:
 
